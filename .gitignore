@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+venv/
+*.egg
+
+# Node
+node_modules/
+.next/
+
+# Build outputs
+packages/web/frontend/dist/
+packages/desktop/dist/
+packages/desktop/out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db-journal
+*.db-wal
+
+# Electron
+*.dmg
+*.exe
+*.nsis
